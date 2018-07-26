@@ -8,3 +8,10 @@ cd rasterview-master/
 make
 ~~~
 
+아래 매시지 발생해서 fltk 설치후 다시 실행
+configure: error: Sorry, rasterview requires FLTK 1.1.x or later.
+
+~~~
+brew install fltk
+./configure
+~~~
